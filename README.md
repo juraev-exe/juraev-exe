@@ -37,30 +37,7 @@ I'm **JA**, a cybersecurity student and software developer from Tajikistan. I bu
 
 </div>
 
-## `./projects`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/juraev-exe/WhereDidItGoNew">WhereDidItGoNew</a></h3>
-      <p>Local-first personal finance tracker for expenses, budgets, debts, and spending insights.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Vue-35495E?style=flat&logo=vuedotjs&logoColor=4FC08D" alt="Vue" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Offline--first-263238?style=flat" alt="Offline-first" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/juraev-exe/PersonalDashboard">PersonalDashboard</a></h3>
-      <p>Offline-first personal dashboard for tasks, habits, focus, and finances.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Supabase-1C1C1C?style=flat&logo=supabase&logoColor=3FCF8E" alt="Supabase" />
-      </p>
-    </td>
-  </tr>
-</table>
 
 ## `./activity.sh`
 
